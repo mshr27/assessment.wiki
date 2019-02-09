@@ -1,0 +1,17 @@
+# 診断結果
+[こちら](Results)
+- {userName}のいいところは声ですです'
+- {userName}のいいところはまなざしです'
+- {userName}のいいところは情熱ですです'
+- {userName}のいいところは厳しさですです'
+- {userName}のいいところは知識ですです'
+- {userName}のいいところはユニークさです'
+- {userName}のいいところは用心深さです'
+- {userName}のいいところは見た目です'
+- {userName}のいいところは決断力です'
+- {userName}のいいところは思いやりです'
+- {userName}のいいところは感受性です'
+- {userName}のいいところは節度です'
+- {userName}のいいところは好奇心です'
+- {userName}のいいところは気配りですです'
+- {userName}のいいところはその全てです'
